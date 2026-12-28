@@ -1,40 +1,42 @@
 <!doctype html>
-<html lang="en" dir="ltr">
+<html lang="ar" dir="rtl">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Courses · IT Academy</title>
-<meta name="description" content="Two tracks: Full Stack Web Developer (HTML, CSS, JavaScript) and C++. A track is the order the courses are taken in. Every course is free.">
+<title>الكورسات · IT Academy</title>
+<meta name="description" content="مسارين: فول ستاك ويب ديفيلوبر (HTML ثم CSS ثم JavaScript) وC++. كل كورس مجاني، والأعداد حقيقية.">
 <meta name="theme-color" content="#090E12">
 <link rel="icon" href="mark.svg" type="image/svg+xml">
+<link rel="alternate" hreflang="ar" href="https://baselayman12.github.io/it-academy/courses.html">
+<link rel="alternate" hreflang="en" href="https://baselayman12.github.io/it-academy/en/courses.html">
+<link rel="alternate" hreflang="x-default" href="https://baselayman12.github.io/it-academy/courses.html">
 <link rel="stylesheet" href="fonts.css">
 <link rel="stylesheet" href="site.css">
 </head>
-<body data-page="courses">
+<body data-page="courses.html">
 <nav class="nav">
   <div class="wrap nav-in">
-    <a class="brand" href="index.html" aria-label="IT Academy home"><svg viewBox="0 0 24 24" aria-hidden="true"><rect width="24" height="24" fill="#C9F26B"/><path d="M9.2 6.4 4.4 12l4.8 5.6M14.8 6.4 19.6 12l-4.8 5.6" fill="none" stroke="#090E12" stroke-width="1.9"/></svg><span data-site-name>IT Academy</span></a>
-    <button class="btn btn--line btn--sm nav-toggle" aria-expanded="false" aria-controls="navlinks">Menu</button>
+    <a class="brand" href="" aria-label="الصفحة الرئيسية"><svg viewBox="0 0 24 24" aria-hidden="true"><rect width="24" height="24" fill="#C9F26B"/><path d="M9.2 6.4 4.4 12l4.8 5.6M14.8 6.4 19.6 12l-4.8 5.6" fill="none" stroke="#090E12" stroke-width="1.9"/></svg><span data-site-name>IT Academy</span></a>
+    <button class="btn btn--line btn--sm nav-toggle" aria-expanded="false" aria-controls="navlinks" data-label-open="القائمة" data-label-close="اقفل">القائمة</button>
     <div class="nav-links" id="navlinks">
-      <a href="courses.html" aria-current="page">Courses</a>
-      <a href="how-it-works.html">How it works</a>
-      <a href="contact.html">Contact</a>
-      <a href="profile.html">Profile</a>
-      <a class="btn btn--lime btn--sm nav-cta" href="lesson-01.html">Lesson 01</a>
+      <span class="lang"><a class="lang-a" href="en/courses.html" hreflang="en" lang="en" title="English">English</a></span>
+      <a href="courses.html" aria-current="page">الكورسات</a>
+      <a href="how-it-works.html">إزاي بيشتغل</a>
+      <a href="contact.html">تواصل</a>
+      <a href="profile.html">حسابي</a>
+      <a class="btn btn--lime btn--sm nav-cta" href="lesson-01.html">ابدأ الدرس 01</a>
     </div>
   </div>
 </nav>
+
 <header class="phead">
   <div class="wrap phead-grid">
     <div>
-      <p class="kicker">Courses</p>
-      <h1>Two tracks. <em class="serif">One method.</em></h1>
-      <p class="lede">A track is a program, not a playlist: the courses inside it, in the order they should be taken. Every course keeps the same loop, video, questions, task with a model solution.</p>
+      <p class="kicker">الكورسات</p>
+      <h1>مسارين. طريقة واحدة.</h1>
+      <p class="lede">المسار برنامج، مش قائمة فيديوهات: الكورسات اللي جواه بالترتيب اللي المفروض تتاخد بيه.</p>
     </div>
-    <div class="phead-side">
-      <div>Live now<br><b>HTML · 4 of 31 lessons</b></div>
-      <div style="margin-top:18px">Next to film<br><b>CSS</b></div>
-    </div>
+    <div class="phead-side"><span>متاح دلوقتي<br><b>HTML · 4 من 31 درس</b></span><span>اللي جاي<br><b>CSS</b></span></div>
   </div>
 </header>
 
@@ -42,68 +44,49 @@
   <div class="wrap">
     <div class="tracks">
       <a class="track track--live" href="track-full-stack.html">
-        <span class="track-num">Track 01</span>
+        <span class="track-num">مسار 01</span>
         <div>
-          <h2>Full Stack Web Developer</h2>
-          <p class="sub">Start with structure, then make it look right, then make it answer back. Three courses, taken in this order.</p>
-          <div class="track-flow">
-            <span class="tf tf--live">HTML<i>4 of 31 · live</i></span>
-            <span class="tf-arrow">&#8594;</span>
-            <span class="tf tf--next">CSS<i>next to film</i></span>
-            <span class="tf-arrow">&#8594;</span>
-            <span class="tf">JavaScript<i>planned</i></span>
-          </div>
-          <div class="track-facts"><span>3 courses</span><span>93 lessons planned</span><span>4 live</span><span>Free</span></div>
+          <h2>فول ستاك ويب ديفيلوبر</h2>
+          <p class="sub">ابدأ بالهيكل، بعدين خلّيه يبان حلو، بعدين خلّيه يرد. تلات كورسات بالترتيب.</p>
+          <div class="track-flow"><span class="tf tf--live">HTML<i>4 من 31 · متاح</i></span><span class="tf-arrow">&#8594;</span><span class="tf tf--next">CSS<i>بيتصور</i></span><span class="tf-arrow">&#8594;</span><span class="tf">JavaScript<i>مخطط</i></span></div>
+          <div class="track-facts"><span>3 كورسات</span><span>93 درس مخطط</span><span>4 متاح</span><span>مجاني</span></div>
         </div>
         <span class="row-go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 18 18 6M9 6h9v9"/></svg></span>
       </a>
       <a class="track" href="track-cpp.html">
-        <span class="track-num">Track 02</span>
+        <span class="track-num">مسار 02</span>
         <div>
           <h2>C++</h2>
-          <p class="sub">One language, taken properly: the fundamentals first, then object oriented C++. For anyone with a university course starting.</p>
-          <div class="track-flow">
-            <span class="tf tf--next">C++ Fundamentals<i>first</i></span>
-            <span class="tf-arrow">&#8594;</span>
-            <span class="tf">Object Oriented C++<i>planned</i></span>
-          </div>
-          <div class="track-facts"><span>2 courses</span><span>0 live</span><span>Not filmed yet</span></div>
+          <p class="sub">لغة واحدة، ماخدة بجد: الأساسيات الأول، بعدين OOP. لحد اللي عنده كورس الجامعة بيبدأ.</p>
+          <div class="track-flow"><span class="tf tf--next">أساسيات C++<i>الأول</i></span><span class="tf-arrow">&#8594;</span><span class="tf">OOP C++<i>مخطط</i></span></div>
+          <div class="track-facts"><span>كورسين</span><span>0 متاح</span><span>لسه مااتصورش</span><span>مجاني</span></div>
         </div>
         <span class="row-go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 18 18 6M9 6h9v9"/></svg></span>
       </a>
     </div>
-    <div class="pricing">
-      <span class="pricing-lbl">Pricing</span>
-      <p>Every course on this site is free. No card, no trial, no upgrade at lesson four, and nothing to buy later.</p>
-    </div>
-    <p class="rows-note">A third track, networking and security, is where this goes next. It is not on this page until it has lessons behind it.</p>
+    <p class="rows-note">إزاي بيشتغل الدرس وإيه اللي بيتطلب منك، في صفحة الطريقة. <a href="how-it-works.html">إزاي بيشتغل</a></p>
   </div>
 </section>
 
-<section class="sec" style="padding-top:0">
+<section class="sec">
   <div class="wrap">
-    <div class="noteblock noteblock--dark" style="margin-top:0">
-      <div style="border-color:var(--lime)">
-        <h4>What a lesson is</h4>
-        <p>A video in Egyptian colloquial Arabic, three to five questions on that exact video, then a task with a model solution you reveal only after you have tried it yourself.</p>
-      </div>
-      <div style="border-color:var(--lime)">
-        <h4>What a track is</h4>
-        <p>A track is the order the courses should be taken in, and the certificate at the end names the track, not a single course.</p>
+    <div class="sec-head">
+      <div>
+        <p class="kicker">معنى الحالات</p>
       </div>
     </div>
+    <div class="legend"><span><b>متاح دلوقتي</b> الدرس متنزل وتقدر تفتحه وتعمله دلوقتي.</span><span><b>بيتصور</b> الفيديو بيتصور، والسكريبت جاهز.</span><span><b>السكريبت جاهز</b> الدرس متكتب ولسه مااتصورش.</span><span><b>مخطط</b> في خطة الكورس، ولسه مااتكتبش.</span></div>
   </div>
 </section>
 
 <section class="band">
   <div class="wrap band-in">
     <div>
-      <h2>Start where the track starts.</h2>
-      <p>Lesson 01 of HTML is open, no account and no card. If it is not for you, you have lost three minutes.</p>
+      <h2>ابدأ من أول درس متاح.</h2>
+      <p>الدرس 01 مفتوح، من غير حساب ولا تحميل.</p>
     </div>
     <div class="band-acts">
-      <a class="btn btn--lime" href="lesson-01.html">Open lesson 01 <span class="arw">&#8594;</span></a>
-      <a class="btn btn--line" href="contact.html">Ask about the track</a>
+      <a class="btn btn--lime" href="lesson-01.html">افتح الدرس 01 <span class="arw" aria-hidden="true">&#8594;</span></a>
     </div>
   </div>
 </section>
@@ -112,41 +95,42 @@
     <div class="foot-grid">
       <div>
         <p class="foot-name" data-site-name>IT Academy</p>
-        <p>Arabic-first programming lessons from IT Study, taught by Basel Ayman. Every lesson is a video, questions on it, and a task with a model solution.</p>
+        <p>دروس برمجة بالعربي من IT Study. كل درس: فيديو، أسئلة عليه، وتاسك بحل نموذجي.</p>
+        <p class="foot-support"><a href="https://chat.whatsapp.com/GYiQBdW6Md6D8p8ytwFw7H?s=cl&p=a&iam=2" rel="noopener">جروب واتساب IT Study</a> · أسئلة؟ اسأل في جروب الواتساب، الرد في خلال يومين.</p>
       </div>
       <div>
-        <h4>Pages</h4>
+        <h4>الصفحات</h4>
         <ul>
-          <li><a href="courses.html">Courses</a></li>
-          <li><a href="course-html.html">HTML course</a></li>
-          <li><a href="lesson-01.html">Lesson 01</a></li>
-          <li><a href="how-it-works.html">How it works</a></li>
-          <li><a href="contact.html">Contact</a></li>
-          <li><a href="profile.html">Profile</a></li>
-          <li><a href="certificate.html">Certificate</a></li>
+          <li><a href="courses.html">كل الكورسات</a></li>
+          <li><a href="course-html.html">كورس HTML</a></li>
+          <li><a href="lesson-01.html">الدرس 01</a></li>
+          <li><a href="how-it-works.html">إزاي بيشتغل</a></li>
+          <li><a href="contact.html">تواصل</a></li>
+          <li><a href="profile.html">حسابي</a></li>
+          <li><a href="certificate.html">الشهادة</a></li>
         </ul>
       </div>
       <div>
-        <h4>Courses</h4>
+        <h4>الكورسات</h4>
         <ul>
-          <li><a href="track-full-stack.html">Full Stack Web Developer</a></li>
+          <li><a href="track-full-stack.html">فول ستاك ويب ديفيلوبر</a></li>
           <li><a href="track-cpp.html">C++</a></li>
-          <li><a href="course-html.html">HTML course</a></li>
+          <li><a href="course-html.html">كورس HTML</a></li>
         </ul>
       </div>
       <div>
-        <h4>Elsewhere</h4>
+        <h4>برّه الموقع</h4>
         <ul>
-          <li><a href="https://www.youtube.com/@itstudyy" rel="noopener">IT Study on YouTube</a></li>
-          <li><a href="https://www.linkedin.com/in/baselayman-dev?utm_source=share_via&amp;utm_content=profile&amp;utm_medium=member_android" rel="noopener">Basel Ayman on LinkedIn</a></li>
-          <li><a href="https://chat.whatsapp.com/GYiQBdW6Md6D8p8ytwFw7H?s=cl&amp;p=a&amp;iam=2" rel="noopener">IT Study WhatsApp group</a></li>
+          <li><a href="https://www.youtube.com/@itstudyy" rel="noopener">IT Study على يوتيوب</a></li>
+          <li><a href="https://www.linkedin.com/in/baselayman-dev?utm_source=share_via&utm_content=profile&utm_medium=member_android" rel="noopener">باسل أيمن على لينكد إن</a></li>
+          <li><a href="https://chat.whatsapp.com/GYiQBdW6Md6D8p8ytwFw7H?s=cl&p=a&iam=2" rel="noopener">جروب واتساب IT Study</a></li>
         </ul>
-        <p class="mono" style="margin-top:18px;color:var(--on-dark-2)">Built in Cairo</p>
+        <p class="mono" style="margin-top:18px;color:var(--on-dark-2)">اتعمل في القاهرة</p>
       </div>
     </div>
     <div class="foot-base">
       <span>2026 <span data-site-name>IT Academy</span></span>
-      <span>Design prototype · v1</span>
+      <span>بروتوتايب تصميم · v2</span>
     </div>
   </div>
 </footer>
