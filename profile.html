@@ -1,40 +1,42 @@
 <!doctype html>
-<html lang="en" dir="ltr">
+<html lang="ar" dir="rtl">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Profile · IT Academy</title>
-<meta name="description" content="Student profile. Opens with student accounts: your level, the lessons you finished, and the tasks you built.">
+<title>حسابي · IT Academy</title>
+<meta name="description" content="صفحة الطالب بتفتح مع الحسابات: مستواك، الدروس اللي خلصتها، والتاسكات اللي عملتها. لحد ساعتها، مفيش حساب.">
 <meta name="theme-color" content="#090E12">
 <link rel="icon" href="mark.svg" type="image/svg+xml">
+<link rel="alternate" hreflang="ar" href="https://baselayman12.github.io/it-academy/profile.html">
+<link rel="alternate" hreflang="en" href="https://baselayman12.github.io/it-academy/en/profile.html">
+<link rel="alternate" hreflang="x-default" href="https://baselayman12.github.io/it-academy/profile.html">
 <link rel="stylesheet" href="fonts.css">
 <link rel="stylesheet" href="site.css">
 </head>
-<body data-page="profile">
+<body data-page="profile.html">
 <nav class="nav">
   <div class="wrap nav-in">
-    <a class="brand" href="index.html" aria-label="IT Academy home"><svg viewBox="0 0 24 24" aria-hidden="true"><rect width="24" height="24" fill="#C9F26B"/><path d="M9.2 6.4 4.4 12l4.8 5.6M14.8 6.4 19.6 12l-4.8 5.6" fill="none" stroke="#090E12" stroke-width="1.9"/></svg><span data-site-name>IT Academy</span></a>
-    <button class="btn btn--line btn--sm nav-toggle" aria-expanded="false" aria-controls="navlinks">Menu</button>
+    <a class="brand" href="" aria-label="الصفحة الرئيسية"><svg viewBox="0 0 24 24" aria-hidden="true"><rect width="24" height="24" fill="#C9F26B"/><path d="M9.2 6.4 4.4 12l4.8 5.6M14.8 6.4 19.6 12l-4.8 5.6" fill="none" stroke="#090E12" stroke-width="1.9"/></svg><span data-site-name>IT Academy</span></a>
+    <button class="btn btn--line btn--sm nav-toggle" aria-expanded="false" aria-controls="navlinks" data-label-open="القائمة" data-label-close="اقفل">القائمة</button>
     <div class="nav-links" id="navlinks">
-      <a href="courses.html">Courses</a>
-      <a href="how-it-works.html">How it works</a>
-      <a href="contact.html">Contact</a>
-      <a href="profile.html" aria-current="page">Profile</a>
-      <a class="btn btn--lime btn--sm nav-cta" href="lesson-01.html">Lesson 01</a>
+      <span class="lang"><a class="lang-a" href="en/profile.html" hreflang="en" lang="en" title="English">English</a></span>
+      <a href="courses.html">الكورسات</a>
+      <a href="how-it-works.html">إزاي بيشتغل</a>
+      <a href="contact.html">تواصل</a>
+      <a href="profile.html" aria-current="page">حسابي</a>
+      <a class="btn btn--lime btn--sm nav-cta" href="lesson-01.html">ابدأ الدرس 01</a>
     </div>
   </div>
 </nav>
+
 <header class="phead">
   <div class="wrap prof-head">
     <div>
-      <p class="kicker">Student profile</p>
-      <h1>Profiles open <em class="serif">with accounts.</em></h1>
-      <p class="lede">Once student accounts are live, every student gets a page here: their level, the lessons they finished, and the tasks they built. Accounts are not open yet, so this page asks you to sign in and stops there. Nothing on it is made up.</p>
+      <p class="kicker">بروفايل الطالب</p>
+      <h1>البروفايل بيفتح مع الحسابات.</h1>
+      <p class="lede">لما الحسابات تشتغل، كل طالب هيبقى له صفحة: مستواه، الدروس اللي خلصها، والتاسكات اللي عملها. الحسابات لسه مفتوحتش، فالصفحة دي بتقولك تدخل إزاي وبتقف عند كده. مفيش حاجة فيها متألفة.</p>
     </div>
-    <div class="phead-side" style="text-align:left">
-      <div>Status<br><b>Sign-in required</b></div>
-      <div style="margin-top:18px">Opens with<br><b>Student accounts</b></div>
-    </div>
+    <div class="phead-side"><span>الحالة<br><b>محتاج تسجيل دخول</b></span><span>بيفتح بـ<br><b>حسابات الطلاب</b></span></div>
   </div>
 </header>
 
@@ -42,46 +44,31 @@
   <div class="wrap">
     <div class="prof-cols">
       <div>
-        <p class="kicker" style="color:#2C6A22">What the page will show</p>
-        <h2 style="font-size:clamp(1.7rem,3vw,2.4rem);margin-top:12px">Three things, all of them yours</h2>
-        <p style="margin-top:14px;font-size:15px;line-height:1.6;color:var(--on-light-2)">A profile is your own record, not a scoreboard. Nobody sees another student's page, and there is no rank and no percentage, because a beginner should never be able to see how far behind they are.</p>
-        <ul class="ladder" style="margin-top:24px">
-          <li><span class="lv">01</span><div><h4>Your level</h4><p>Watcher, Builder, Shipper. Each one earned by something you can point at, never bought and never given.</p></div><span class="need">With accounts</span></li>
-          <li><span class="lv">02</span><div><h4>Lessons you finished</h4><p>The lessons you watched and the ones still waiting, in the order they were taught.</p></div><span class="need">With accounts</span></li>
-          <li><span class="lv">03</span><div><h4>The tasks you built</h4><p>Every task you wrote and checked against the model solution, kept as a list you can open again.</p></div><span class="need">With accounts</span></li>
-        </ul>
+        <p class="kicker" style="color:#2C6A22">الصفحة هتعرض إيه</p>
+        <h2 style="font-size:clamp(1.8rem,3.4vw,2.8rem);margin-top:12px">تلات حاجات، كلها بتاعتك.</h2>
+        <p style="margin-top:14px;color:var(--on-light-2);max-width:52ch">البروفايل سجلك، مش لوحة نتايج. مفيش حد بيشوف صفحة حد، ومفيش ترتيب ومفيش نسبة، لأن المبتدئ مش المفروض يشوف اللي قبله بقد إيه.</p>
+        <ul class="ladder" style="margin-top:22px"><li><span class="lv">01</span><div><h4>مستواك</h4><p>متفرج، بنّاء، ومشحّن. كل واحد بيتاخد بحاجة تعملها، مش بعدد أيام.</p></div></li><li><span class="lv">02</span><div><h4>الدروس اللي خلصتها</h4><p>الدروس اللي علمتها كتم، وانتقلت للي بعدها.</p></div></li><li><span class="lv">03</span><div><h4>التاسكات اللي عملتها</h4><p>الملفات اللي بنيتها، وكل واحد اتقارن بالحل النموذجي.</p></div></li></ul>
       </div>
       <div class="side-card side-card--ink">
-        <h4>Sign-in required</h4>
-        <p style="margin-top:12px;font-size:14px;line-height:1.6;color:var(--on-dark-2)">There is no account system yet, so there is no profile to open and nothing to show you here. When accounts go live this page asks you to sign in first, then shows your own work and nothing else.</p>
-        <p style="margin-top:16px;font-size:13px;line-height:1.55;color:var(--on-dark-2)">Until then, the lessons are open to everyone and need no account at all.</p>
-        <a class="btn btn--lime btn--sm" href="lesson-01.html" style="margin-top:20px">Start lesson 01</a>
+        <h4>لحد ما الحسابات تفتح</h4>
+        <h3 style="font-family:var(--display);font-size:clamp(1.4rem,2.4vw,1.9rem);margin-top:10px">الدُفعة موجودة في الجروب.</h3>
+        <p style="margin-top:12px;color:var(--on-dark-2)">الطلبة بيتكلموا في جروب الواتساب، وده أسرع مكان تسأل فيه دلوقتي.</p>
+        <p class="mono" style="margin-top:18px;color:var(--on-dark-2)">جروب واتساب</p>
+        <p style="margin-top:12px"><a class="btn btn--lime btn--sm" href="https://chat.whatsapp.com/GYiQBdW6Md6D8p8ytwFw7H?s=cl&p=a&iam=2" rel="noopener">افتح الجروب <span class="arw" aria-hidden="true">&#8594;</span></a></p>
       </div>
     </div>
   </div>
 </section>
 
-<section class="sec" style="padding-top:0">
-  <div class="wrap prof-cols">
-    <div>
-      <p class="kicker">Until accounts open</p>
-      <h2 style="font-size:clamp(1.6rem,2.8vw,2.2rem);margin-top:12px">The cohort is already in the group</h2>
-      <p style="margin-top:14px;font-size:15px;line-height:1.6;color:var(--on-dark-2);max-width:44ch">Who is on which lesson, who built the task this week, who is stuck. That conversation already happens in the IT Study group, so it does not need a page to hold it.</p>
-      <a class="chan" href="https://chat.whatsapp.com/GYiQBdW6Md6D8p8ytwFw7H?s=cl&amp;p=a&amp;iam=2" rel="noopener" style="margin-top:22px">
-        <span class="lbl">IT Study</span>
-        <h3>WhatsApp group</h3>
-        <p>Ask a question, post what you built, or ask for the next lesson to be filmed sooner.</p>
-        <span class="go">Open the group <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 18 18 6M9 6h9v9"/></svg></span>
-      </a>
-    </div>
-    <div class="side-card side-card--ink">
-      <h4>Next up</h4>
-      <a class="next" href="lesson-01.html" style="border:0;padding:0">
-        <span class="lbl">Lesson 05</span>
-        <h4>Headings that mean something</h4>
-        <p>Filming · opens with chapter 02</p>
-      </a>
-      <p style="margin-top:16px;font-size:13px;line-height:1.55;color:var(--on-dark-2)">Finished the four published lessons? The next chapter is being filmed now.</p>
+<section class="sec">
+  <div class="wrap">
+    <div class="nextcard">
+      <div>
+        <p class="lbl">اللي جاي</p>
+        <h3 style="margin-top:6px">الدرس 05</h3>
+        <p class="lt" style="margin-top:6px">بيتصور · بيفتح مع الفصل 02</p>
+      </div>
+      <a class="btn btn--line btn--sm" href="course-html.html">شوف الكورس <span class="arw" aria-hidden="true">&#8594;</span></a>
     </div>
   </div>
 </section>
@@ -90,41 +77,42 @@
     <div class="foot-grid">
       <div>
         <p class="foot-name" data-site-name>IT Academy</p>
-        <p>Arabic-first programming lessons from IT Study, taught by Basel Ayman. Every lesson is a video, questions on it, and a task with a model solution.</p>
+        <p>دروس برمجة بالعربي من IT Study. كل درس: فيديو، أسئلة عليه، وتاسك بحل نموذجي.</p>
+        <p class="foot-support"><a href="https://chat.whatsapp.com/GYiQBdW6Md6D8p8ytwFw7H?s=cl&p=a&iam=2" rel="noopener">جروب واتساب IT Study</a> · أسئلة؟ اسأل في جروب الواتساب، الرد في خلال يومين.</p>
       </div>
       <div>
-        <h4>Pages</h4>
+        <h4>الصفحات</h4>
         <ul>
-          <li><a href="courses.html">Courses</a></li>
-          <li><a href="course-html.html">HTML course</a></li>
-          <li><a href="lesson-01.html">Lesson 01</a></li>
-          <li><a href="how-it-works.html">How it works</a></li>
-          <li><a href="contact.html">Contact</a></li>
-          <li><a href="profile.html">Profile</a></li>
-          <li><a href="certificate.html">Certificate</a></li>
+          <li><a href="courses.html">كل الكورسات</a></li>
+          <li><a href="course-html.html">كورس HTML</a></li>
+          <li><a href="lesson-01.html">الدرس 01</a></li>
+          <li><a href="how-it-works.html">إزاي بيشتغل</a></li>
+          <li><a href="contact.html">تواصل</a></li>
+          <li><a href="profile.html">حسابي</a></li>
+          <li><a href="certificate.html">الشهادة</a></li>
         </ul>
       </div>
       <div>
-        <h4>Courses</h4>
+        <h4>الكورسات</h4>
         <ul>
-          <li><a href="track-full-stack.html">Full Stack Web Developer</a></li>
+          <li><a href="track-full-stack.html">فول ستاك ويب ديفيلوبر</a></li>
           <li><a href="track-cpp.html">C++</a></li>
-          <li><a href="course-html.html">HTML course</a></li>
+          <li><a href="course-html.html">كورس HTML</a></li>
         </ul>
       </div>
       <div>
-        <h4>Elsewhere</h4>
+        <h4>برّه الموقع</h4>
         <ul>
-          <li><a href="https://www.youtube.com/@itstudyy" rel="noopener">IT Study on YouTube</a></li>
-          <li><a href="https://www.linkedin.com/in/baselayman-dev?utm_source=share_via&amp;utm_content=profile&amp;utm_medium=member_android" rel="noopener">Basel Ayman on LinkedIn</a></li>
-          <li><a href="https://chat.whatsapp.com/GYiQBdW6Md6D8p8ytwFw7H?s=cl&amp;p=a&amp;iam=2" rel="noopener">IT Study WhatsApp group</a></li>
+          <li><a href="https://www.youtube.com/@itstudyy" rel="noopener">IT Study على يوتيوب</a></li>
+          <li><a href="https://www.linkedin.com/in/baselayman-dev?utm_source=share_via&utm_content=profile&utm_medium=member_android" rel="noopener">باسل أيمن على لينكد إن</a></li>
+          <li><a href="https://chat.whatsapp.com/GYiQBdW6Md6D8p8ytwFw7H?s=cl&p=a&iam=2" rel="noopener">جروب واتساب IT Study</a></li>
         </ul>
-        <p class="mono" style="margin-top:18px;color:var(--on-dark-2)">Built in Cairo</p>
+        <p class="mono" style="margin-top:18px;color:var(--on-dark-2)">اتعمل في القاهرة</p>
       </div>
     </div>
     <div class="foot-base">
       <span>2026 <span data-site-name>IT Academy</span></span>
-      <span>Design prototype · v1</span>
+      <span>بروتوتايب تصميم · v2</span>
     </div>
   </div>
 </footer>
