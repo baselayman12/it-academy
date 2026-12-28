@@ -1,9 +1,9 @@
 /* IT Academy - typography
-   Family names here match the CSS variables in site.css
-   (--display, --serif, --sans, --mono, --ar), which site.css reads by name.
-   Fonts are served from Google Fonts so every weight and the Arabic face are complete.
-   The local .woff2 files in this repository are kept but no longer referenced. */
-@import url('https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=Instrument+Serif:ital@0;1&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans+Arabic:wght@400;500&display=swap');
+   Arabic first, Latin second. One import carries every family the two mirrors use:
+   IBM Plex Sans Arabic (400/500/600/700) for Arabic text and headings,
+   Bricolage Grotesque for Latin display, Instrument Serif for the one italic accent,
+   IBM Plex Sans and Plex Mono for Latin body and labels. */
+@import url('https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=Instrument+Serif:ital@0;1&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap');
 
 html:root{
   --display:'Bricolage Grotesque','Bricolage','Helvetica Neue',Arial,sans-serif;
@@ -11,4 +11,5 @@ html:root{
   --sans:'IBM Plex Sans','Plex Sans','Segoe UI',system-ui,sans-serif;
   --mono:'IBM Plex Mono','Plex Mono',ui-monospace,'Consolas',monospace;
   --ar:'IBM Plex Sans Arabic','Plex Arabic','Segoe UI',Tahoma,sans-serif;
+  --ar-display:'IBM Plex Sans Arabic',sans-serif;
 }
