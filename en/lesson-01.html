@@ -1,0 +1,227 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lesson 01: Introduction, VS Code and the first file · IT Academy</title>
+<meta name="description" content="The first lesson: make a folder, write your first two HTML elements, and see them in the browser. A 2:59 video, questions, and a task with a model solution.">
+<meta name="theme-color" content="#090E12">
+<link rel="icon" href="../mark.svg" type="image/svg+xml">
+<link rel="alternate" hreflang="ar" href="https://baselayman12.github.io/it-academy/lesson-01.html">
+<link rel="alternate" hreflang="en" href="https://baselayman12.github.io/it-academy/en/lesson-01.html">
+<link rel="alternate" hreflang="x-default" href="https://baselayman12.github.io/it-academy/lesson-01.html">
+<link rel="stylesheet" href="../fonts.css">
+<link rel="stylesheet" href="../site.css">
+</head>
+<body data-page="lesson-01.html">
+<nav class="nav">
+  <div class="wrap nav-in">
+    <a class="brand" href="../" aria-label="IT Academy home"><svg viewBox="0 0 24 24" aria-hidden="true"><rect width="24" height="24" fill="#C9F26B"/><path d="M9.2 6.4 4.4 12l4.8 5.6M14.8 6.4 19.6 12l-4.8 5.6" fill="none" stroke="#090E12" stroke-width="1.9"/></svg><span data-site-name>IT Academy</span></a>
+    <button class="btn btn--line btn--sm nav-toggle" aria-expanded="false" aria-controls="navlinks" data-label-open="Menu" data-label-close="Close">Menu</button>
+    <div class="nav-links" id="navlinks">
+      <span class="lang"><a class="lang-a" href="../lesson-01.html" hreflang="ar" lang="ar" title="العربية">العربية</a></span>
+      <a href="../courses.html">Courses</a>
+      <a href="../how-it-works.html">How it works</a>
+      <a href="../contact.html">Contact</a>
+      <a href="../profile.html">Profile</a>
+      <a class="btn btn--lime btn--sm nav-cta" href="../lesson-01.html">Start lesson 01</a>
+    </div>
+  </div>
+</nav>
+
+<header class="lhead">
+  <div class="wrap">
+    <p class="crumb"><a href="../courses.html">Courses</a><span>/</span><a href="../track-full-stack.html">Full Stack</a><span>/</span><a href="../course-html.html">HTML</a><span>/</span>Lesson 01</p>
+    <h1>Introduction, VS Code and the first file</h1>
+    <div class="lmeta"><span>Lesson <b>01</b> of 31</span><span><b>2:59</b> video</span><span>Egyptian Arabic</span><span>Chapter 01, Foundations</span><span>No account</span></div>
+  </div>
+</header>
+
+<div class="steprail">
+  <div class="wrap steprail-in"><a class="sr-step is-active" href="#watch" data-target="watch"><b>01</b><span>Watch</span></a><a class="sr-step" href="#questions" data-target="questions"><b>02</b><span>Answer</span></a><a class="sr-step" href="#task" data-target="task"><b>03</b><span>Build</span></a>
+    <div class="steprail-progress"></div>
+  </div>
+</div>
+
+<div class="lesson-wrap">
+  <div class="wrap lesson-grid">
+    <div class="lesson-main">
+
+      <section class="lsec lsec-obj">
+        <h2>What you'll be able to do after this lesson</h2>
+        <ul><li><span>Open a folder in VS Code and make a file inside it.</span></li><li><span>Write a heading and a paragraph, and close every tag you opened.</span></li><li><span>See the page in the browser with no server and no internet.</span></li></ul>
+      </section>
+
+      <section class="lsec" id="watch" data-step="watch">
+        <div class="lsec-head"><span class="n">01</span><h2>Watch the lesson</h2><span class="t">2:59</span></div>
+        <div class="video-block">
+          <a href="https://youtu.be/TJWD15c8W1A" rel="noopener" aria-label="IT Study · Introduction, VS Code and the first file">
+            <img src="../TJWD15c8W1A.jpg" width="960" height="540" alt="" loading="eager" decoding="async">
+            <span class="play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></span>
+          </a>
+          <div class="cap"><span><b>IT Study</b> · Introduction, VS Code and the first file</span><span>The video opens on YouTube.</span></div>
+        </div>
+        <p style="margin-top:14px"><a class="btn btn--line btn--sm" href="#read">Read the lesson instead <span class="arw" aria-hidden="true">&#8594;</span></a></p>
+      </section>
+
+      <section class="lsec" id="read" data-step="read">
+        <div class="lsec-head"><span class="n">01b</span><h2>Read the lesson instead</h2></div>
+        <div class="readbar"><span class="tag">Written version</span><p>The same lesson in writing, for anyone who would rather read than watch. Same order as the video, same examples.</p></div>
+        <div class="prose">
+          <h3><span class="num">01</span>What HTML actually is</h3>
+          <p>HTML is not a programming language. It is a <strong>markup language</strong>. You are not telling the computer to do arithmetic, you are telling it: this is a heading, this is a paragraph, this is an image. The browser reads that and draws it on screen the way you asked.</p>
+          <p>Your file is an ordinary text file, the same as any Notepad file, except its extension is <code>.html</code>. That extension is how the browser knows it is a page and not just words.</p>
+          <div class="mnote"><svg class="hand" viewBox="0 0 30 26" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M28 3C20 2 9 5 4 14"/><path d="M4 14l1-6M4 14l6-1"/></svg><span class="lbl">Note</span>In the end the whole page is one file on your machine. No server and no internet in this step at all.</div>
+
+          <h3><span class="num">02</span>Before any code: a folder and an editor</h3>
+          <p>The mistake that tires people out in the first week is letting files pile up on the Desktop. Make one folder called <code>html-course</code>, work inside it from day one, and put every new file in it.</p>
+          <p>The editor we use is <strong>VS Code</strong>. You do not need to configure anything, but understand that it does not run the page. It writes the file and saves it.</p>
+          <ul>
+            <li>Open VS Code, choose <code>File &gt; Open Folder</code>, and pick the folder you made.</li>
+            <li>On the left the folder name appears empty. Right click it and choose <code>New File</code>.</li>
+            <li>Name the file <code>index.html</code>, all lowercase, and the extension <code>.html</code> and nothing else.</li>
+          </ul>
+
+          <h3><span class="num">03</span>The first element you write</h3>
+          <p>Type these two lines into the file exactly, then save with <code>Ctrl + S</code>:</p>
+          <div class="code"><div class="chead2"><span>index.html</span><span>the first two elements</span></div><pre><span class="t">&lt;h1&gt;</span>مكتبة اللغات<span class="t">&lt;/h1&gt;</span>
+<span class="t">&lt;p&gt;</span>كتب عربية وإنجليزية وألمانية<span class="t">&lt;/p&gt;</span></pre></div>
+          <p><code>&lt;h1&gt;</code> is a heading, the biggest one on the page. <code>&lt;p&gt;</code> is a paragraph. Everything between the opening tag and the closing tag is the content.</p>
+
+          <h3><span class="num">04</span>Opening, closing, and void elements</h3>
+          <p>Every element you open, you close, and the closing tag carries a slash: <code>&lt;/h1&gt;</code>. Forget the slash and the element swallows whatever comes after it.</p>
+          <p>Some elements have no content, so they never close: <code>&lt;br&gt;</code>, <code>&lt;img&gt;</code>, <code>&lt;hr&gt;</code>. These are called void elements.</p>
+
+          <h3><span class="num">05</span>How to see what you wrote</h3>
+          <p>No server and no uploading. Go to the folder, double click <code>index.html</code>, and it opens in the browser straight away.</p>
+          <p>After any edit: save in VS Code, go back to the browser and press Refresh. If you do not see the change, make sure you actually saved, and that you are editing the same file you opened.</p>
+
+          <h3><span class="num">06</span>First-time mistakes</h3>
+          <ul>
+            <li><strong>The name became index.html.txt</strong>: Windows hides extensions, so you think you saved .html and it saved .txt. If the browser shows you the code itself, this is why.</li>
+            <li><strong>You forgot a closing tag</strong>: the page will not throw an error, but the element swallows the one after it. Train yourself to close everything you open, on the same line.</li>
+            <li><strong>You typed text outside any element</strong>: the text shows, but with no shape and no meaning, and later CSS will be much harder to apply.</li>
+          </ul>
+
+          <h3><span class="num">07</span>Summary</h3>
+          <p>You made a folder, made an <code>index.html</code> file inside it, wrote two elements, and saw them in the browser. That is the whole lesson, and every lesson after this adds elements to that same file.</p>
+        </div>
+
+      </section>
+
+      <section class="lsec" id="questions" data-step="questions">
+        <div class="lsec-head"><span class="n">02</span><h2>Answer four questions</h2><span class="t">Saved in this browser only.</span></div>
+        <div class="qlist" data-quiz data-word-correct="correct" data-word-yours="your answer" data-word-all="all correct">
+          <div class="q" data-answer="b">
+            <p class="q-t">1. What extension does an HTML file carry?</p>
+            <div class="opts" role="radiogroup"><button class="opt" data-key="a" role="radio" aria-checked="false"><span class="mk"></span>.txt<span class="tag"></span></button><button class="opt" data-key="b" role="radio" aria-checked="false"><span class="mk"></span>.html<span class="tag"></span></button><button class="opt" data-key="c" role="radio" aria-checked="false"><span class="mk"></span>.web<span class="tag"></span></button></div>
+          </div>
+          <div class="q" data-answer="a">
+            <p class="q-t">2. Which editor does the lesson use to write the file?</p>
+            <div class="opts" role="radiogroup"><button class="opt" data-key="a" role="radio" aria-checked="false"><span class="mk"></span>VS Code<span class="tag"></span></button><button class="opt" data-key="b" role="radio" aria-checked="false"><span class="mk"></span>Microsoft Word<span class="tag"></span></button><button class="opt" data-key="c" role="radio" aria-checked="false"><span class="mk"></span>Notepad<span class="tag"></span></button></div>
+          </div>
+          <div class="q" data-answer="c">
+            <p class="q-t">3. How do you see the page you just wrote?</p>
+            <div class="opts" role="radiogroup"><button class="opt" data-key="a" role="radio" aria-checked="false"><span class="mk"></span>Upload it to a server first<span class="tag"></span></button><button class="opt" data-key="b" role="radio" aria-checked="false"><span class="mk"></span>Print it from the editor<span class="tag"></span></button><button class="opt" data-key="c" role="radio" aria-checked="false"><span class="mk"></span>Double click the file and it opens in the browser<span class="tag"></span></button></div>
+          </div>
+          <div class="q" data-answer="a">
+            <p class="q-t">4. What comes first, before any code?</p>
+            <div class="opts" role="radiogroup"><button class="opt" data-key="a" role="radio" aria-checked="false"><span class="mk"></span>A folder for the course with the file inside it<span class="tag"></span></button><button class="opt" data-key="b" role="radio" aria-checked="false"><span class="mk"></span>Installing a web server<span class="tag"></span></button><button class="opt" data-key="c" role="radio" aria-checked="false"><span class="mk"></span>A domain name<span class="tag"></span></button></div>
+          </div>
+          <p class="lesson-score"><b data-score dir="ltr">0 / 4</b><span data-score-word></span><span>· Answers stay on this page, nothing is sent anywhere.</span></p>
+        </div>
+      </section>
+
+      <section class="lsec" id="task" data-step="task">
+        <div class="lsec-head"><span class="n">03</span><h2>Build the task</h2><span class="t">About 10 minutes</span></div>
+        <div class="taskcard" id="task-card">
+          <span class="stamp">Task 01 · built</span>
+          <p class="lbl">Task 01 · your first page</p>
+          <h3>Make the file you will keep coming back to</h3>
+          <p>Create a folder for the course, put an <b>index.html</b> file inside it, and give the page a heading and one line of text. This file is your bookstore page, and every lesson from here adds to it.</p>
+          <ol><li>A folder for the course, with <b>index.html</b> inside it.</li><li>One heading with the shop name, and one paragraph under it.</li><li>The file opens in the browser and shows both.</li></ol>
+          <button class="btn btn--lime btn--sm" data-toggle-solution="sol-01" data-label-show="Reveal model solution" data-label-hide="Hide model solution">Reveal model solution</button>
+          <div class="solbox" id="sol-01" hidden>
+            <div class="head"><span>index.html</span><span>model solution</span></div>
+            <pre>&lt;h1&gt;مكتبة اللغات&lt;/h1&gt;
+&lt;p&gt;كتب عربية وإنجليزية وألمانية&lt;/p&gt;</pre>
+          </div>
+          <p style="margin-top:14px;font-size:13px">Build it first. Open the solution when your page is done, then read your code line by line against it.</p>
+          <div class="checklist"><button class="check" role="checkbox" aria-checked="false"><span class="bx"></span><span>My file is named index.html, not index.html.txt.</span></button><button class="check" role="checkbox" aria-checked="false"><span class="bx"></span><span>Every tag I opened, I closed.</span></button><button class="check" role="checkbox" aria-checked="false"><span class="bx"></span><span>The browser shows the heading and the paragraph, with no angle brackets on screen.</span></button></div>
+        </div>
+
+        <div class="markdone" style="margin-top:clamp(20px,2.6vw,30px)">
+          <button class="btn btn--line btn--sm" data-mark-done="lesson-01" aria-pressed="false" data-label-todo="Mark this lesson done" data-label-done="Marked done ✓">Mark this lesson done</button>
+          <span class="progress-note">Saved in this browser only.</span>
+        </div>
+
+        <div class="nextcard">
+          <div>
+            <p class="lbl">Next</p>
+            <h3 style="margin-top:6px">02 · Doctype, basic structure, headings and paragraphs</h3>
+            <p class="lt" style="margin-top:6px">8:45 · opens after this one</p>
+          </div>
+          <a class="btn btn--line btn--sm" href="https://youtu.be/wTY2y3MCOXU" rel="noopener">Open lesson 02 <span class="arw" aria-hidden="true">&#8594;</span></a>
+        </div>
+
+        <p class="progress-note" style="margin-top:22px"><a href="https://chat.whatsapp.com/GYiQBdW6Md6D8p8ytwFw7H?s=cl&p=a&iam=2" rel="noopener">Stuck? Ask in the WhatsApp group.</a></p>
+      </section>
+    </div>
+
+    <aside class="side">
+      <div class="side-card">
+        <h4>Chapter 01, Foundations</h4>
+        <ul class="side-list"><li class="is-now"><b>01</b><span>Introduction, VS Code And First File</span></li><li><b>02</b><span>Doctype, Basic Structure, Headings And Paragraph</span></li><li><b>03</b><span>What Is An HTML Element</span></li><li><b>04</b><span>Attributes, Values And Global Attributes</span></li></ul>
+        <a class="btn btn--line btn--sm" style="margin-top:16px" href="../course-html.html">See the whole course <span class="arw" aria-hidden="true">&#8594;</span></a>
+      </div>
+    </aside>
+  </div>
+</div>
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <p class="foot-name" data-site-name>IT Academy</p>
+        <p>Programming lessons in Arabic, from IT Study. Every lesson: a video, questions on it, and a task with a model solution.</p>
+        <p class="foot-support"><a href="https://chat.whatsapp.com/GYiQBdW6Md6D8p8ytwFw7H?s=cl&p=a&iam=2" rel="noopener">IT Study WhatsApp group</a> · Questions? Ask in the WhatsApp group. Answers within two days.</p>
+      </div>
+      <div>
+        <h4>Pages</h4>
+        <ul>
+          <li><a href="../courses.html">All courses</a></li>
+          <li><a href="../course-html.html">HTML course</a></li>
+          <li><a href="../lesson-01.html">Lesson 01</a></li>
+          <li><a href="../how-it-works.html">How it works</a></li>
+          <li><a href="../contact.html">Contact</a></li>
+          <li><a href="../profile.html">Profile</a></li>
+          <li><a href="../certificate.html">Certificate</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Courses</h4>
+        <ul>
+          <li><a href="../track-full-stack.html">Full Stack Web Developer</a></li>
+          <li><a href="../track-cpp.html">C++</a></li>
+          <li><a href="../course-html.html">HTML course</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Elsewhere</h4>
+        <ul>
+          <li><a href="https://www.youtube.com/@itstudyy" rel="noopener">IT Study on YouTube</a></li>
+          <li><a href="https://www.linkedin.com/in/baselayman-dev?utm_source=share_via&utm_content=profile&utm_medium=member_android" rel="noopener">Basel Ayman on LinkedIn</a></li>
+          <li><a href="https://chat.whatsapp.com/GYiQBdW6Md6D8p8ytwFw7H?s=cl&p=a&iam=2" rel="noopener">IT Study WhatsApp group</a></li>
+        </ul>
+        <p class="mono" style="margin-top:18px;color:var(--on-dark-2)">Built in Cairo</p>
+      </div>
+    </div>
+    <div class="foot-base">
+      <span>2026 <span data-site-name>IT Academy</span></span>
+      <span>Design prototype · v2</span>
+    </div>
+  </div>
+</footer>
+<script src="../site.config.js"></script>
+<script src="../site.js" defer></script>
+</body>
+</html>
