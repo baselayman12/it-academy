@@ -213,4 +213,27 @@
     });
   }
   syncCounts();
+
+  /* ---- language choice, remembered -------------------------------------
+     The switcher is two plain links and needs no script. This only remembers
+     which one was pressed, and only the Arabic home page acts on it: if the
+     visitor chose English, it sends them to the English home once. Nothing
+     else redirects, so a deep link always stays where it points. */
+  var LANG_KEY = 'ita-lang';
+  document.querySelectorAll('.lang-a').forEach(function (a) {
+    a.addEventListener('click', function () {
+      var target = a.getAttribute('hreflang');
+      try { window.localStorage.setItem(LANG_KEY, target); } catch (e) {}
+    });
+  });
+  var path = window.location.pathname;
+  var isArabicHome = /\/it-academy\/(index\.html)?$/.test(path);
+  if (isArabicHome && document.documentElement.lang === 'ar') {
+    var chosen = null;
+    try { chosen = window.localStorage.getItem(LANG_KEY); } catch (e) {}
+    if (chosen === 'en') {
+      var alt = document.querySelector('link[rel="alternate"][hreflang="en"]');
+      if (alt) window.location.replace(alt.getAttribute('href'));
+    }
+  }
 })();
